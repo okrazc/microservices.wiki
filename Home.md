@@ -9,3 +9,21 @@ A rate limiting pattern is appropriate in many scenarios, but it is particularly
 ## Saga distributed transactions pattern
 
 The Saga design pattern is a way to manage data consistency across microservices in distributed transaction scenarios. A saga is a sequence of transactions that updates each service and publishes a message or event to trigger the next transaction step. If a step fails, the saga executes compensating transactions that counteract the preceding transactions.
+
+
+## Sidecar pattern
+
+[Sidecar pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sidecar) consists of deploying components of an application into a separate process or container to provide isolation and encapsulation. This pattern can also enable applications to be composed of heterogeneous components and technologies.
+
+This pattern is named Sidecar because it resembles a sidecar attached to a motorcycle. In the pattern, the sidecar is attached to a parent application and provides supporting features for the application. The sidecar also shares the same lifecycle as the parent application, being created and retired alongside the parent. The sidecar pattern is sometimes referred to as the sidekick pattern and is a decomposition pattern.
+
+## Sharding pattern
+[Sharding Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) is when we divide a data store into a set of horizontal partitions or shards. This can improve scalability when storing and accessing large volumes of data.
+
+## Saga distributed transactions pattern
+
+The [Saga design pattern](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga) is a way to manage data consistency across microservices in distributed transaction scenarios. A saga is a sequence of transactions that updates each service and publishes a message or event to trigger the next transaction step. If a step fails, the saga executes compensating transactions that counteract the preceding transactions.
+
+## Strangler Fig pattern
+
+To implement [Strangler FIg pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig) incrementally migrate a legacy system by gradually replacing specific pieces of functionality with new applications and services. As features from the legacy system are replaced, the new system eventually replaces all of the old system's features, strangling the old system and allowing you to decommission it.
