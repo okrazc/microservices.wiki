@@ -42,3 +42,11 @@ To implement [Strangler FIg pattern](https://learn.microsoft.com/en-us/azure/arc
 Expose multiple services on a single endpoint and route to the appropriate service based on the request
 Expose multiple instances of the same service on a single endpoint for load balancing or availability purposes
 Expose differing versions of the same service on a single endpoint and route traffic across the different versions
+
+## Throttling pattern
+
+[Throttling pattern:](https://learn.microsoft.com/en-us/azure/architecture/patterns/throttling) Control the consumption of resources used by an instance of an application, an individual tenant, or an entire service. This can allow the system to continue to function and meet service level agreements, even when an increase in demand places an extreme load on resources.
+
+## Cache-Aside pattern
+
+[Cache-Aside pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside): Load data on demand into a cache from a data store. This can improve performance and also helps to maintain consistency between data held in the cache and data in the underlying data store.
