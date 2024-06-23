@@ -50,3 +50,9 @@ Expose differing versions of the same service on a single endpoint and route tra
 ## Cache-Aside pattern
 
 [Cache-Aside pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside): Load data on demand into a cache from a data store. This can improve performance and also helps to maintain consistency between data held in the cache and data in the underlying data store.
+
+
+
+## Choreography pattern
+
+[Choreography pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography): Decentralize workflow logic and distribute the responsibilities to other components within a system.
