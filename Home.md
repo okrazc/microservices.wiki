@@ -56,3 +56,4 @@ Expose differing versions of the same service on a single endpoint and route tra
 ## Choreography pattern
 
 [Choreography pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography): Decentralize workflow logic and distribute the responsibilities to other components within a system.
+A common pattern for communication is to use a centralized service or an orchestrator. Incoming requests flow through the orchestrator as it delegates operations to the respective services. Each service just completes their responsibility and isn't aware of the overall workflow.
