@@ -8,9 +8,9 @@ A rate limiting pattern is appropriate in many scenarios, but it is particularly
 
 ## Saga distributed transactions pattern
 
-The Saga design pattern is a way to manage data consistency across microservices in distributed transaction scenarios. A saga is a sequence of transactions that updates each service and publishes a message or event to trigger the next transaction step. If a step fails, the saga executes compensating transactions that counteract the preceding transactions.
+The [Saga design pattern](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga) is a way to manage data consistency across microservices in distributed transaction scenarios. A saga is a sequence of transactions that updates each service and publishes a message or event to trigger the next transaction step. If a step fails, the saga executes compensating transactions that counteract the preceding transactions.
 
-
+A rate limiting pattern is appropriate in many scenarios, but it is particularly helpful for large-scale repetitive automated tasks such as batch processing.
 ## Sidecar pattern
 
 [Sidecar pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sidecar) consists of deploying components of an application into a separate process or container to provide isolation and encapsulation. This pattern can also enable applications to be composed of heterogeneous components and technologies.
@@ -27,3 +27,11 @@ The [Saga design pattern](https://learn.microsoft.com/en-us/azure/architecture/r
 ## Strangler Fig pattern
 
 To implement [Strangler FIg pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig) incrementally migrate a legacy system by gradually replacing specific pieces of functionality with new applications and services. As features from the legacy system are replaced, the new system eventually replaces all of the old system's features, strangling the old system and allowing you to decommission it.
+
+## Federated Identity pattern
+
+[Federated Identity pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/federated-identity) delegate authentication to an external identity provider. This can simplify development, minimize the requirement for user administration, and improve the user experience of the application.
+
+## Circuit Breaker
+
+[Circuit Breaker pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker) handles faults that might take a variable amount of time to recover from, when connecting to a remote service or resource. This can improve the stability and resiliency of an application.
